@@ -23,7 +23,7 @@
     "test:e2e": "vitest run --config ./vitest.config.e2e.ts"
   },
   "dependencies": {
-    "@nestjs/common": "^12.6.0",
+    "@nestjs/common": "^12.6.3",
     "@nestjs/config": "catalog:",
     "@nestjs/core": "^12.6.0",
     "@nestjs/platform-express": "^12.6.0",
