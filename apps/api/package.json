@@ -26,7 +26,7 @@
     "@nestjs/common": "^12.6.0",
     "@nestjs/config": "catalog:",
     "@nestjs/core": "^12.6.0",
-    "@nestjs/platform-express": "^12.6.0",
+    "@nestjs/platform-express": "^12.6.3",
     "@repo/database": "workspace:*",
     "@repo/shared": "workspace:*",
     "reflect-metadata": "^0.2.2",
